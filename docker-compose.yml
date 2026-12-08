@@ -1,0 +1,132 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: ${DB_DATABASE:-geovis}
+      POSTGRES_USER: ${DB_USERNAME:-geovis_user}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-geovis_password}
+    ports:
+      - "127.0.0.1:${DB_PORT:-5432}:5432"
+    volumes:
+      - geovis-postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USERNAME:-geovis_user} -d ${DB_DATABASE:-geovis}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "127.0.0.1:${REDIS_PORT:-6379}:6379"
+    volumes:
+      - geovis-redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  app:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+      args:
+        CN_MIRRORS: ${CN_MIRRORS:-0}
+    working_dir: /var/www/html
+    environment:
+      APP_ENV: ${APP_ENV:-local}
+      APP_DEBUG: ${APP_DEBUG:-true}
+      APP_KEY: ${APP_KEY:-}
+      APP_URL: ${APP_URL:-http://localhost:18081}
+      DB_CONNECTION: pgsql
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_DATABASE: ${DB_DATABASE:-geovis}
+      DB_USERNAME: ${DB_USERNAME:-geovis_user}
+      DB_PASSWORD: ${DB_PASSWORD:-geovis_password}
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
+      QUEUE_CONNECTION: redis
+      CACHE_STORE: redis
+      SESSION_DRIVER: database
+      SANCTUM_STATEFUL_DOMAINS: "${SANCTUM_STATEFUL_DOMAINS:-localhost,127.0.0.1},localhost:${APP_PORT:-18081},127.0.0.1:${APP_PORT:-18081}"
+    ports:
+      - "127.0.0.1:${APP_PORT:-18081}:8000"
+    # host.docker.internal resolves to the host (the agent) — built in
+    # on Docker Desktop, mapped here for Linux.
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ./:/var/www/html
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    # Preserve Compose's environment in the PHP server subprocess. Otherwise
+    # artisan serve reloads .env and uses the native DB/Redis loopback hosts.
+    command: ["php", "artisan", "serve", "--host=0.0.0.0", "--port=8000", "--no-reload"]
+
+  queue:
+    restart: unless-stopped
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+      args:
+        CN_MIRRORS: ${CN_MIRRORS:-0}
+    working_dir: /var/www/html
+    environment:
+      DB_CONNECTION: pgsql
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_DATABASE: ${DB_DATABASE:-geovis}
+      DB_USERNAME: ${DB_USERNAME:-geovis_user}
+      DB_PASSWORD: ${DB_PASSWORD:-geovis_password}
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
+      QUEUE_CONNECTION: redis
+      CACHE_STORE: redis
+    volumes:
+      - ./:/var/www/html
+    # The queue worker runs AgentCollectionJob, so it needs the same
+    # host.docker.internal mapping as the app service.
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    command: ["php", "artisan", "queue:work", "redis", "--tries=1", "--timeout=900", "--memory=128", "--max-jobs=100", "--max-time=3600"]
+
+  scheduler:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+      args:
+        CN_MIRRORS: ${CN_MIRRORS:-0}
+    working_dir: /var/www/html
+    environment:
+      DB_CONNECTION: pgsql
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_DATABASE: ${DB_DATABASE:-geovis}
+      DB_USERNAME: ${DB_USERNAME:-geovis_user}
+      DB_PASSWORD: ${DB_PASSWORD:-geovis_password}
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
+      QUEUE_CONNECTION: redis
+      CACHE_STORE: redis
+    volumes:
+      - ./:/var/www/html
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    command: ["php", "artisan", "schedule:work"]
+
+volumes:
+  geovis-postgres:
+  geovis-redis:

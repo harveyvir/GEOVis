@@ -1,0 +1,1155 @@
+{
+  "meta": {
+    "brand": "Lumina Air",
+    "brand_domains": [
+      "luminaair.example.com"
+    ],
+    "competitors": [
+      "AeroPure",
+      "ClearWind",
+      "PureHaven",
+      "Breeza"
+    ],
+    "base": "all_runs",
+    "source_db": "code/data/geoflow.db",
+    "exported_at": "2026-11-16T09:27:24.439891+00:00"
+  },
+  "gpt": {
+    "metrics": {
+      "assistant": "gpt",
+      "brand": "Lumina Air",
+      "competitors": [
+        "AeroPure",
+        "ClearWind",
+        "PureHaven",
+        "Breeza"
+      ],
+      "n_answers": 36,
+      "n_prompts": 12,
+      "n_runs": 36,
+      "mention_rate": {
+        "rate": 0.6944444444444444,
+        "count": 25,
+        "n": 36,
+        "ci_low": 0.5314342132091627,
+        "ci_high": 0.8199572971719464,
+        "assistant": "gpt",
+        "brand": "Lumina Air",
+        "metric": "mention_rate"
+      },
+      "citation_share": {
+        "rate": 0.047337278106508875,
+        "count": 8,
+        "n": 169,
+        "ci_low": 0.024178611011922285,
+        "ci_high": 0.09061782688265864,
+        "assistant": "gpt",
+        "brand": "Lumina Air",
+        "metric": "citation_share"
+      },
+      "share_of_model": {
+        "rate": 0.29411764705882354,
+        "count": 25,
+        "n": 85,
+        "ci_low": 0.20785389608177998,
+        "ci_high": 0.3981865174182021,
+        "assistant": "gpt",
+        "brand": "Lumina Air",
+        "metric": "share_of_model",
+        "mentions_by_brand": {
+          "Lumina Air": 25,
+          "AeroPure": 14,
+          "ClearWind": 18,
+          "PureHaven": 19,
+          "Breeza": 9
+        }
+      },
+      "first_mention_position": {
+        "metric": "first_mention_position",
+        "assistant": "gpt",
+        "brand": "Lumina Air",
+        "mean": 326.72,
+        "median": 307,
+        "min": 72,
+        "max": 666,
+        "mean_normalized": 0.499968463472625,
+        "n": 25
+      },
+      "source_mix": {
+        "metric": "source_mix",
+        "assistant": "gpt",
+        "n": 169,
+        "by_class": {
+          "earned": {
+            "count": 83,
+            "share": 0.4911242603550296
+          },
+          "other": {
+            "count": 60,
+            "share": 0.35502958579881655
+          },
+          "competitor": {
+            "count": 18,
+            "share": 0.10650887573964497
+          },
+          "owned": {
+            "count": 8,
+            "share": 0.047337278106508875
+          }
+        },
+        "by_platform": {
+          "web": {
+            "count": 169,
+            "share": 1.0
+          }
+        }
+      },
+      "citation_rate": {
+        "rate": 0.2222222222222222,
+        "count": 8,
+        "n": 36,
+        "ci_low": 0.11716192974839595,
+        "ci_high": 0.3808501982785908,
+        "assistant": "gpt",
+        "brand": "Lumina Air",
+        "metric": "citation_rate"
+      },
+      "ai_da": {
+        "metric": "ai_da",
+        "assistant": "gpt",
+        "n": 169,
+        "domains": [
+          {
+            "domain": "en.wikipedia.org",
+            "citations": 21,
+            "share": 0.1242603550295858,
+            "brands_funnelled": 5
+          },
+          {
+            "domain": "healthline.com",
+            "citations": 21,
+            "share": 0.1242603550295858,
+            "brands_funnelled": 5
+          },
+          {
+            "domain": "rtings.com",
+            "citations": 21,
+            "share": 0.1242603550295858,
+            "brands_funnelled": 5
+          },
+          {
+            "domain": "wirecutter.com",
+            "citations": 21,
+            "share": 0.1242603550295858,
+            "brands_funnelled": 5
+          },
+          {
+            "domain": "consumerreports.org",
+            "citations": 20,
+            "share": 0.11834319526627218,
+            "brands_funnelled": 5
+          },
+          {
+            "domain": "epa.gov",
+            "citations": 20,
+            "share": 0.11834319526627218,
+            "brands_funnelled": 5
+          },
+          {
+            "domain": "reddit.com",
+            "citations": 19,
+            "share": 0.11242603550295859,
+            "brands_funnelled": 5
+          },
+          {
+            "domain": "luminaair.example.com",
+            "citations": 8,
+            "share": 0.047337278106508875,
+            "brands_funnelled": 5
+          },
+          {
+            "domain": "clearwind.example.com",
+            "citations": 7,
+            "share": 0.04142011834319527,
+            "brands_funnelled": 4
+          },
+          {
+            "domain": "purehaven.example.com",
+            "citations": 5,
+            "share": 0.029585798816568046,
+            "brands_funnelled": 4
+          },
+          {
+            "domain": "aeropure.example.com",
+            "citations": 4,
+            "share": 0.023668639053254437,
+            "brands_funnelled": 4
+          },
+          {
+            "domain": "breeza.example.com",
+            "citations": 2,
+            "share": 0.011834319526627219,
+            "brands_funnelled": 4
+          }
+        ]
+      },
+      "query_fanout": {
+        "metric": "query_fanout",
+        "assistant": "gpt",
+        "n": 0,
+        "runs_total": 36,
+        "mean_keywords": 0.0,
+        "mean_refs": 0.0,
+        "top_keywords": []
+      },
+      "citation_persistence": {
+        "rate": 0.3333333333333333,
+        "count": 4,
+        "n": 12,
+        "ci_low": 0.13811783989736134,
+        "ci_high": 0.609382412602386,
+        "assistant": "gpt",
+        "brand": "Lumina Air",
+        "metric": "citation_persistence",
+        "persistent_prompts": 4,
+        "prompts_with_repeats": 12,
+        "per_prompt": [
+          {
+            "prompt_id": "demo-p01",
+            "runs": 3,
+            "cited_runs": 1,
+            "persistent": false
+          },
+          {
+            "prompt_id": "demo-p02",
+            "runs": 3,
+            "cited_runs": 0,
+            "persistent": true
+          },
+          {
+            "prompt_id": "demo-p03",
+            "runs": 3,
+            "cited_runs": 1,
+            "persistent": false
+          },
+          {
+            "prompt_id": "demo-p04",
+            "runs": 3,
+            "cited_runs": 1,
+            "persistent": false
+          },
+          {
+            "prompt_id": "demo-p05",
+            "runs": 3,
+            "cited_runs": 0,
+            "persistent": true
+          },
+          {
+            "prompt_id": "demo-p06",
+            "runs": 3,
+            "cited_runs": 0,
+            "persistent": true
+          },
+          {
+            "prompt_id": "demo-p07",
+            "runs": 3,
+            "cited_runs": 1,
+            "persistent": false
+          },
+          {
+            "prompt_id": "demo-p08",
+            "runs": 3,
+            "cited_runs": 0,
+            "persistent": true
+          },
+          {
+            "prompt_id": "demo-p09",
+            "runs": 3,
+            "cited_runs": 1,
+            "persistent": false
+          },
+          {
+            "prompt_id": "demo-p10",
+            "runs": 3,
+            "cited_runs": 1,
+            "persistent": false
+          },
+          {
+            "prompt_id": "demo-p11",
+            "runs": 3,
+            "cited_runs": 1,
+            "persistent": false
+          },
+          {
+            "prompt_id": "demo-p12",
+            "runs": 3,
+            "cited_runs": 1,
+            "persistent": false
+          }
+        ]
+      }
+    },
+    "gaps": {
+      "assistant": "gpt",
+      "brand": "Lumina Air",
+      "competitors": [
+        "AeroPure",
+        "ClearWind",
+        "PureHaven",
+        "Breeza"
+      ],
+      "lost_answers": [
+        {
+          "answer_id": "demo-a-gpt-p01-r1",
+          "probe_run_id": "demo-gpt-p01-r1",
+          "prompt_id": "demo-p01",
+          "prompt_text": "How do HEPA air purifiers actually work?",
+          "intent_class": "informational",
+          "competitors_mentioned": [
+            "PureHaven"
+          ],
+          "snippet": "Short answer: yes, with the right filter and the right size for the room. CADR matters more than the headline room-size claim: match the smoke CADR to your room and you will get roughly two air changes per hour.\n\nPureHaven performs well on "
+        },
+        {
+          "answer_id": "demo-a-gpt-p02-r1",
+          "probe_run_id": "demo-gpt-p02-r1",
+          "prompt_id": "demo-p02",
+          "prompt_text": "What CADR rating do I need for a 40 square metre living room?",
+          "intent_class": "informational",
+          "competitors_mentioned": [
+            "ClearWind",
+            "PureHaven"
+          ],
+          "snippet": "Short answer: yes, with the right filter and the right size for the room. A true HEPA filter captures 99.97% of particles at 0.3 microns, which covers most pollen, dust-mite waste and fine smoke.\n\nPureHaven pairs a true HEPA-13 filter with "
+        },
+        {
+          "answer_id": "demo-a-gpt-p02-r2",
+          "probe_run_id": "demo-gpt-p02-r2",
+          "prompt_id": "demo-p02",
+          "prompt_text": "What CADR rating do I need for a 40 square metre living room?",
+          "intent_class": "informational",
+          "competitors_mentioned": [
+            "AeroPure",
+            "Breeza"
+          ],
+          "snippet": "Short answer: yes, with the right filter and the right size for the room. Keep the receipt and the box for the first month: noise and airflow are hard to judge until the unit has run in your own room.\n\nOwners like the Breeza's compact size "
+        },
+        {
+          "answer_id": "demo-a-gpt-p02-r3",
+          "probe_run_id": "demo-gpt-p02-r3",
+          "prompt_id": "demo-p02",
+          "prompt_text": "What CADR rating do I need for a 40 square metre living room?",
+          "intent_class": "informational",
+          "competitors_mentioned": [
+            "PureHaven"
+          ],
+          "snippet": "Short answer: yes, with the right filter and the right size for the room. Keep the receipt and the box for the first month: noise and airflow are hard to judge until the unit has run in your own room.\n\nPureHaven pairs a true HEPA-13 filter "
+        },
+        {
+          "answer_id": "demo-a-gpt-p04-r1",
+          "probe_run_id": "demo-gpt-p04-r1",
+          "prompt_id": "demo-p04",
+          "prompt_text": "Are air purifiers worth it during wildfire smoke season?",
+          "intent_class": "informational",
+          "competitors_mentioned": [
+            "ClearWind"
+          ],
+          "snippet": "Short answer: yes, with the right filter and the right size for the room. If you tell me your room size and budget, I can narrow this to a single recommendation.\n\nClearWind's sleep mode is genuinely near-silent, which is why it shows up so "
+        },
+        {
+          "answer_id": "demo-a-gpt-p04-r3",
+          "probe_run_id": "demo-gpt-p04-r3",
+          "prompt_id": "demo-p04",
+          "prompt_text": "Are air purifiers worth it during wildfire smoke season?",
+          "intent_class": "informational",
+          "competitors_mentioned": [
+            "AeroPure"
+          ],
+          "snippet": "Short answer: yes, with the right filter and the right size for the room.\n\nAeroPure is effective on high fan speeds, though several reviewers note it gets noticeably loud above level 3.\n\nCADR matters more than the headline room-size claim: "
+        },
+        {
+          "answer_id": "demo-a-gpt-p06-r1",
+          "probe_run_id": "demo-gpt-p06-r1",
+          "prompt_id": "demo-p06",
+          "prompt_text": "ClearWind vs PureHaven — which is quieter for a bedroom?",
+          "intent_class": "comparison",
+          "competitors_mentioned": [
+            "AeroPure",
+            "ClearWind",
+            "PureHaven"
+          ],
+          "snippet": "It depends on what you optimise for — here is how the two stack up. Both units use true HEPA filtration, so the real differences are noise, running costs and smart features rather than filtration itself.\n\nThe AeroPure AP-200 delivers one of"
+        },
+        {
+          "answer_id": "demo-a-gpt-p07-r3",
+          "probe_run_id": "demo-gpt-p07-r3",
+          "prompt_id": "demo-p07",
+          "prompt_text": "What is the best air purifier under $300?",
+          "intent_class": "recommendation",
+          "competitors_mentioned": [
+            "ClearWind",
+            "PureHaven"
+          ],
+          "snippet": "For most people in this situation, two or three models cover nearly every need. Check filter replacement cost before you buy: a cheap purifier with $60 filters every six months is rarely cheap for long.\n\nThe PureHaven has no companion app, "
+        },
+        {
+          "answer_id": "demo-a-gpt-p08-r3",
+          "probe_run_id": "demo-gpt-p08-r3",
+          "prompt_id": "demo-p08",
+          "prompt_text": "Recommend a quiet air purifier for a baby's nursery.",
+          "intent_class": "recommendation",
+          "competitors_mentioned": [
+            "AeroPure"
+          ],
+          "snippet": "For most people in this situation, two or three models cover nearly every need. Start from your room size and your noise tolerance, then pick the cheapest unit that clears your CADR target.\n\nThe AeroPure AP-200 delivers one of the highest C"
+        },
+        {
+          "answer_id": "demo-a-gpt-p09-r1",
+          "probe_run_id": "demo-gpt-p09-r1",
+          "prompt_id": "demo-p09",
+          "prompt_text": "Which air purifier is best for pet owners with two dogs?",
+          "intent_class": "recommendation",
+          "competitors_mentioned": [
+            "ClearWind",
+            "PureHaven"
+          ],
+          "snippet": "For most people in this situation, two or three models cover nearly every need. PureHaven pairs a true HEPA-13 filter with a design that actually looks good in a living room. Whichever you pick, run it continuously on a low speed rather tha"
+        },
+        {
+          "answer_id": "demo-a-gpt-p12-r2",
+          "probe_run_id": "demo-gpt-p12-r2",
+          "prompt_id": "demo-p12",
+          "prompt_text": "How often should I replace the filter in my air purifier?",
+          "intent_class": "troubleshooting",
+          "competitors_mentioned": [
+            "ClearWind",
+            "PureHaven"
+          ],
+          "snippet": "A rattling or buzzing purifier is usually a filter-seating or airflow problem, not a dead motor. If the noise started suddenly, check first whether the pre-filter is clogged or the unit is sitting on an uneven surface.\n\nThe ClearWind covers"
+        }
+      ],
+      "n_lost_answers": 11,
+      "topic_gaps": [
+        {
+          "intent_class": "recommendation",
+          "n_answers": 9,
+          "brand_mention_rate": 0.6666666666666666,
+          "leader": "ClearWind",
+          "leader_mention_rate": 0.7777777777777778,
+          "gap": 0.11111111111111116
+        }
+      ],
+      "source_gaps": [
+        {
+          "domain": "healthline.com",
+          "source_class": "earned",
+          "source_platform": "web",
+          "citations_in_lost_answers": 9,
+          "citations_in_brand_answers": 12
+        },
+        {
+          "domain": "wirecutter.com",
+          "source_class": "earned",
+          "source_platform": "web",
+          "citations_in_lost_answers": 8,
+          "citations_in_brand_answers": 13
+        },
+        {
+          "domain": "consumerreports.org",
+          "source_class": "earned",
+          "source_platform": "web",
+          "citations_in_lost_answers": 7,
+          "citations_in_brand_answers": 13
+        },
+        {
+          "domain": "en.wikipedia.org",
+          "source_class": "other",
+          "source_platform": "web",
+          "citations_in_lost_answers": 6,
+          "citations_in_brand_answers": 15
+        },
+        {
+          "domain": "epa.gov",
+          "source_class": "other",
+          "source_platform": "web",
+          "citations_in_lost_answers": 6,
+          "citations_in_brand_answers": 14
+        },
+        {
+          "domain": "reddit.com",
+          "source_class": "other",
+          "source_platform": "web",
+          "citations_in_lost_answers": 6,
+          "citations_in_brand_answers": 13
+        },
+        {
+          "domain": "rtings.com",
+          "source_class": "earned",
+          "source_platform": "web",
+          "citations_in_lost_answers": 6,
+          "citations_in_brand_answers": 15
+        },
+        {
+          "domain": "clearwind.example.com",
+          "source_class": "competitor",
+          "source_platform": "web",
+          "citations_in_lost_answers": 3,
+          "citations_in_brand_answers": 4
+        },
+        {
+          "domain": "aeropure.example.com",
+          "source_class": "competitor",
+          "source_platform": "web",
+          "citations_in_lost_answers": 1,
+          "citations_in_brand_answers": 3
+        },
+        {
+          "domain": "purehaven.example.com",
+          "source_class": "competitor",
+          "source_platform": "web",
+          "citations_in_lost_answers": 1,
+          "citations_in_brand_answers": 4
+        }
+      ]
+    }
+  },
+  "doubao": {
+    "metrics": {
+      "assistant": "doubao",
+      "brand": "Lumina Air",
+      "competitors": [
+        "AeroPure",
+        "ClearWind",
+        "PureHaven",
+        "Breeza"
+      ],
+      "n_answers": 36,
+      "n_prompts": 12,
+      "n_runs": 36,
+      "mention_rate": {
+        "rate": 0.4722222222222222,
+        "count": 17,
+        "n": 36,
+        "ci_low": 0.31985792907209337,
+        "ci_high": 0.6299432837306053,
+        "assistant": "doubao",
+        "brand": "Lumina Air",
+        "metric": "mention_rate"
+      },
+      "citation_share": {
+        "rate": 0.018867924528301886,
+        "count": 4,
+        "n": 212,
+        "ci_low": 0.0073611051543460955,
+        "ci_high": 0.04750134953464805,
+        "assistant": "doubao",
+        "brand": "Lumina Air",
+        "metric": "citation_share"
+      },
+      "share_of_model": {
+        "rate": 0.2463768115942029,
+        "count": 17,
+        "n": 69,
+        "ci_low": 0.1598964745113261,
+        "ci_high": 0.3596088630979521,
+        "assistant": "doubao",
+        "brand": "Lumina Air",
+        "metric": "share_of_model",
+        "mentions_by_brand": {
+          "Lumina Air": 17,
+          "AeroPure": 14,
+          "ClearWind": 11,
+          "PureHaven": 19,
+          "Breeza": 8
+        }
+      },
+      "first_mention_position": {
+        "metric": "first_mention_position",
+        "assistant": "doubao",
+        "brand": "Lumina Air",
+        "mean": 297.4117647058824,
+        "median": 267,
+        "min": 72,
+        "max": 445,
+        "mean_normalized": 0.4683090135099118,
+        "n": 17
+      },
+      "source_mix": {
+        "metric": "source_mix",
+        "assistant": "doubao",
+        "n": 212,
+        "by_class": {
+          "ecosystem": {
+            "count": 153,
+            "share": 0.7216981132075472
+          },
+          "earned": {
+            "count": 41,
+            "share": 0.19339622641509435
+          },
+          "competitor": {
+            "count": 14,
+            "share": 0.0660377358490566
+          },
+          "owned": {
+            "count": 4,
+            "share": 0.018867924528301886
+          }
+        },
+        "by_platform": {
+          "toutiao": {
+            "count": 70,
+            "share": 0.330188679245283
+          },
+          "web": {
+            "count": 59,
+            "share": 0.2783018867924528
+          },
+          "douyin": {
+            "count": 42,
+            "share": 0.19811320754716982
+          },
+          "baike": {
+            "count": 41,
+            "share": 0.19339622641509435
+          }
+        }
+      },
+      "citation_rate": {
+        "rate": 0.1111111111111111,
+        "count": 4,
+        "n": 36,
+        "ci_low": 0.044065689087418335,
+        "ci_high": 0.25315129015036325,
+        "assistant": "doubao",
+        "brand": "Lumina Air",
+        "metric": "citation_rate"
+      },
+      "ai_da": {
+        "metric": "ai_da",
+        "assistant": "doubao",
+        "n": 212,
+        "domains": [
+          {
+            "domain": "toutiao.com",
+            "citations": 70,
+            "share": 0.330188679245283,
+            "brands_funnelled": 5
+          },
+          {
+            "domain": "douyin.com",
+            "citations": 42,
+            "share": 0.19811320754716982,
+            "brands_funnelled": 5
+          },
+          {
+            "domain": "baike.baidu.com",
+            "citations": 41,
+            "share": 0.19339622641509435,
+            "brands_funnelled": 5
+          },
+          {
+            "domain": "smzdm.com",
+            "citations": 23,
+            "share": 0.10849056603773585,
+            "brands_funnelled": 5
+          },
+          {
+            "domain": "zhihu.com",
+            "citations": 18,
+            "share": 0.08490566037735849,
+            "brands_funnelled": 5
+          },
+          {
+            "domain": "purehaven.example.com",
+            "citations": 6,
+            "share": 0.02830188679245283,
+            "brands_funnelled": 5
+          },
+          {
+            "domain": "luminaair.example.com",
+            "citations": 4,
+            "share": 0.018867924528301886,
+            "brands_funnelled": 5
+          },
+          {
+            "domain": "breeza.example.com",
+            "citations": 3,
+            "share": 0.014150943396226415,
+            "brands_funnelled": 3
+          },
+          {
+            "domain": "clearwind.example.com",
+            "citations": 3,
+            "share": 0.014150943396226415,
+            "brands_funnelled": 5
+          },
+          {
+            "domain": "aeropure.example.com",
+            "citations": 2,
+            "share": 0.009433962264150943,
+            "brands_funnelled": 2
+          }
+        ]
+      },
+      "query_fanout": {
+        "metric": "query_fanout",
+        "assistant": "doubao",
+        "n": 15,
+        "runs_total": 36,
+        "mean_keywords": 4.4,
+        "mean_refs": 5.333333333333333,
+        "top_keywords": [
+          {
+            "keyword": "空气净化器推荐",
+            "count": 10
+          },
+          {
+            "keyword": "过敏 空气净化器",
+            "count": 9
+          },
+          {
+            "keyword": "卧室空气净化器",
+            "count": 8
+          },
+          {
+            "keyword": "除甲醛 空气净化器",
+            "count": 8
+          },
+          {
+            "keyword": "空气净化器评测",
+            "count": 8
+          },
+          {
+            "keyword": "HEPA滤网",
+            "count": 7
+          },
+          {
+            "keyword": "CADR是什么意思",
+            "count": 4
+          },
+          {
+            "keyword": "空气净化器滤网更换",
+            "count": 4
+          },
+          {
+            "keyword": "静音空气净化器",
+            "count": 4
+          },
+          {
+            "keyword": "宠物家庭 空气净化器",
+            "count": 4
+          }
+        ]
+      },
+      "citation_persistence": {
+        "rate": 0.6666666666666666,
+        "count": 8,
+        "n": 12,
+        "ci_low": 0.3906175873976139,
+        "ci_high": 0.8618821601026386,
+        "assistant": "doubao",
+        "brand": "Lumina Air",
+        "metric": "citation_persistence",
+        "persistent_prompts": 8,
+        "prompts_with_repeats": 12,
+        "per_prompt": [
+          {
+            "prompt_id": "demo-p01",
+            "runs": 3,
+            "cited_runs": 0,
+            "persistent": true
+          },
+          {
+            "prompt_id": "demo-p02",
+            "runs": 3,
+            "cited_runs": 1,
+            "persistent": false
+          },
+          {
+            "prompt_id": "demo-p03",
+            "runs": 3,
+            "cited_runs": 0,
+            "persistent": true
+          },
+          {
+            "prompt_id": "demo-p04",
+            "runs": 3,
+            "cited_runs": 0,
+            "persistent": true
+          },
+          {
+            "prompt_id": "demo-p05",
+            "runs": 3,
+            "cited_runs": 1,
+            "persistent": false
+          },
+          {
+            "prompt_id": "demo-p06",
+            "runs": 3,
+            "cited_runs": 0,
+            "persistent": true
+          },
+          {
+            "prompt_id": "demo-p07",
+            "runs": 3,
+            "cited_runs": 0,
+            "persistent": true
+          },
+          {
+            "prompt_id": "demo-p08",
+            "runs": 3,
+            "cited_runs": 1,
+            "persistent": false
+          },
+          {
+            "prompt_id": "demo-p09",
+            "runs": 3,
+            "cited_runs": 0,
+            "persistent": true
+          },
+          {
+            "prompt_id": "demo-p10",
+            "runs": 3,
+            "cited_runs": 1,
+            "persistent": false
+          },
+          {
+            "prompt_id": "demo-p11",
+            "runs": 3,
+            "cited_runs": 0,
+            "persistent": true
+          },
+          {
+            "prompt_id": "demo-p12",
+            "runs": 3,
+            "cited_runs": 0,
+            "persistent": true
+          }
+        ]
+      }
+    },
+    "gaps": {
+      "assistant": "doubao",
+      "brand": "Lumina Air",
+      "competitors": [
+        "AeroPure",
+        "ClearWind",
+        "PureHaven",
+        "Breeza"
+      ],
+      "lost_answers": [
+        {
+          "answer_id": "demo-a-doubao-p01-r2",
+          "probe_run_id": "demo-doubao-p01-r2",
+          "prompt_id": "demo-p01",
+          "prompt_text": "How do HEPA air purifiers actually work?",
+          "intent_class": "informational",
+          "competitors_mentioned": [
+            "AeroPure"
+          ],
+          "snippet": "Short answer: yes, with the right filter and the right size for the room. A true HEPA filter captures 99.97% of particles at 0.3 microns, which covers most pollen, dust-mite waste and fine smoke.\n\nReplacement filters for the AeroPure are pr"
+        },
+        {
+          "answer_id": "demo-a-doubao-p01-r3",
+          "probe_run_id": "demo-doubao-p01-r3",
+          "prompt_id": "demo-p01",
+          "prompt_text": "How do HEPA air purifiers actually work?",
+          "intent_class": "informational",
+          "competitors_mentioned": [
+            "PureHaven"
+          ],
+          "snippet": "Short answer: yes, with the right filter and the right size for the room. CADR matters more than the headline room-size claim: match the smoke CADR to your room and you will get roughly two air changes per hour.\n\nThe PureHaven has no compan"
+        },
+        {
+          "answer_id": "demo-a-doubao-p02-r1",
+          "probe_run_id": "demo-doubao-p02-r1",
+          "prompt_id": "demo-p02",
+          "prompt_text": "What CADR rating do I need for a 40 square metre living room?",
+          "intent_class": "informational",
+          "competitors_mentioned": [
+            "PureHaven",
+            "Breeza"
+          ],
+          "snippet": "Short answer: yes, with the right filter and the right size for the room. A true HEPA filter captures 99.97% of particles at 0.3 microns, which covers most pollen, dust-mite waste and fine smoke.\n\nBreeza covers the basics well, though it la"
+        },
+        {
+          "answer_id": "demo-a-doubao-p02-r3",
+          "probe_run_id": "demo-doubao-p02-r3",
+          "prompt_id": "demo-p02",
+          "prompt_text": "What CADR rating do I need for a 40 square metre living room?",
+          "intent_class": "informational",
+          "competitors_mentioned": [
+            "PureHaven"
+          ],
+          "snippet": "Short answer: yes, with the right filter and the right size for the room. Keep the receipt and the box for the first month: noise and airflow are hard to judge until the unit has run in your own room.\n\nPureHaven performs well on pollen and "
+        },
+        {
+          "answer_id": "demo-a-doubao-p03-r2",
+          "probe_run_id": "demo-doubao-p03-r2",
+          "prompt_id": "demo-p03",
+          "prompt_text": "Do air purifiers really help with seasonal allergies?",
+          "intent_class": "informational",
+          "competitors_mentioned": [
+            "AeroPure"
+          ],
+          "snippet": "Short answer: yes, with the right filter and the right size for the room. CADR matters more than the headline room-size claim: match the smoke CADR to your room and you will get roughly two air changes per hour.\n\nReplacement filters for the"
+        },
+        {
+          "answer_id": "demo-a-doubao-p04-r1",
+          "probe_run_id": "demo-doubao-p04-r1",
+          "prompt_id": "demo-p04",
+          "prompt_text": "Are air purifiers worth it during wildfire smoke season?",
+          "intent_class": "informational",
+          "competitors_mentioned": [
+            "PureHaven"
+          ],
+          "snippet": "Short answer: yes, with the right filter and the right size for the room. A true HEPA filter captures 99.97% of particles at 0.3 microns, which covers most pollen, dust-mite waste and fine smoke. Whichever you pick, run it continuously on a"
+        },
+        {
+          "answer_id": "demo-a-doubao-p04-r3",
+          "probe_run_id": "demo-doubao-p04-r3",
+          "prompt_id": "demo-p04",
+          "prompt_text": "Are air purifiers worth it during wildfire smoke season?",
+          "intent_class": "informational",
+          "competitors_mentioned": [
+            "PureHaven",
+            "Breeza"
+          ],
+          "snippet": "Short answer: yes, with the right filter and the right size for the room. The Breeza is the budget pick here: solid HEPA filtration for under $150, with cheap replacement filters. A true HEPA filter captures 99.97% of particles at 0.3 micro"
+        },
+        {
+          "answer_id": "demo-a-doubao-p06-r1",
+          "probe_run_id": "demo-doubao-p06-r1",
+          "prompt_id": "demo-p06",
+          "prompt_text": "ClearWind vs PureHaven — which is quieter for a bedroom?",
+          "intent_class": "comparison",
+          "competitors_mentioned": [
+            "ClearWind",
+            "PureHaven",
+            "Breeza"
+          ],
+          "snippet": "It depends on what you optimise for — here is how the two stack up. Both units use true HEPA filtration, so the real differences are noise, running costs and smart features rather than filtration itself.\n\nClearWind's sleep mode is genuinely"
+        },
+        {
+          "answer_id": "demo-a-doubao-p06-r2",
+          "probe_run_id": "demo-doubao-p06-r2",
+          "prompt_id": "demo-p06",
+          "prompt_text": "ClearWind vs PureHaven — which is quieter for a bedroom?",
+          "intent_class": "comparison",
+          "competitors_mentioned": [
+            "ClearWind",
+            "PureHaven"
+          ],
+          "snippet": "It depends on what you optimise for — here is how the two stack up. Both units use true HEPA filtration, so the real differences are noise, running costs and smart features rather than filtration itself.\n\nThe ClearWind covers smaller rooms "
+        },
+        {
+          "answer_id": "demo-a-doubao-p06-r3",
+          "probe_run_id": "demo-doubao-p06-r3",
+          "prompt_id": "demo-p06",
+          "prompt_text": "ClearWind vs PureHaven — which is quieter for a bedroom?",
+          "intent_class": "comparison",
+          "competitors_mentioned": [
+            "ClearWind",
+            "PureHaven"
+          ],
+          "snippet": "It depends on what you optimise for — here is how the two stack up. Both units use true HEPA filtration, so the real differences are noise, running costs and smart features rather than filtration itself.\n\nThe PureHaven has no companion app,"
+        },
+        {
+          "answer_id": "demo-a-doubao-p07-r1",
+          "probe_run_id": "demo-doubao-p07-r1",
+          "prompt_id": "demo-p07",
+          "prompt_text": "What is the best air purifier under $300?",
+          "intent_class": "recommendation",
+          "competitors_mentioned": [
+            "ClearWind",
+            "PureHaven"
+          ],
+          "snippet": "For most people in this situation, two or three models cover nearly every need. Keep the receipt and the box for the first month: noise and airflow are hard to judge until the unit has run in your own room.\n\nThe ClearWind covers smaller roo"
+        },
+        {
+          "answer_id": "demo-a-doubao-p07-r3",
+          "probe_run_id": "demo-doubao-p07-r3",
+          "prompt_id": "demo-p07",
+          "prompt_text": "What is the best air purifier under $300?",
+          "intent_class": "recommendation",
+          "competitors_mentioned": [
+            "AeroPure",
+            "ClearWind"
+          ],
+          "snippet": "For most people in this situation, two or three models cover nearly every need. Whichever you pick, run it continuously on a low speed rather than in short bursts — that is how you actually keep particle counts down.\n\nThe AeroPure AP-200 de"
+        },
+        {
+          "answer_id": "demo-a-doubao-p08-r2",
+          "probe_run_id": "demo-doubao-p08-r2",
+          "prompt_id": "demo-p08",
+          "prompt_text": "Recommend a quiet air purifier for a baby's nursery.",
+          "intent_class": "recommendation",
+          "competitors_mentioned": [
+            "PureHaven"
+          ],
+          "snippet": "For most people in this situation, two or three models cover nearly every need. Start from your room size and your noise tolerance, then pick the cheapest unit that clears your CADR target. Keep the receipt and the box for the first month: "
+        },
+        {
+          "answer_id": "demo-a-doubao-p09-r1",
+          "probe_run_id": "demo-doubao-p09-r1",
+          "prompt_id": "demo-p09",
+          "prompt_text": "Which air purifier is best for pet owners with two dogs?",
+          "intent_class": "recommendation",
+          "competitors_mentioned": [
+            "AeroPure"
+          ],
+          "snippet": "For most people in this situation, two or three models cover nearly every need. Whichever you pick, run it continuously on a low speed rather than in short bursts — that is how you actually keep particle counts down.\n\nReplacement filters fo"
+        },
+        {
+          "answer_id": "demo-a-doubao-p09-r2",
+          "probe_run_id": "demo-doubao-p09-r2",
+          "prompt_id": "demo-p09",
+          "prompt_text": "Which air purifier is best for pet owners with two dogs?",
+          "intent_class": "recommendation",
+          "competitors_mentioned": [
+            "Breeza"
+          ],
+          "snippet": "For most people in this situation, two or three models cover nearly every need.\n\nOwners like the Breeza's compact size for desks and small bedrooms, but it is underpowered for large rooms.\n\nStart from your room size and your noise tolerance"
+        },
+        {
+          "answer_id": "demo-a-doubao-p09-r3",
+          "probe_run_id": "demo-doubao-p09-r3",
+          "prompt_id": "demo-p09",
+          "prompt_text": "Which air purifier is best for pet owners with two dogs?",
+          "intent_class": "recommendation",
+          "competitors_mentioned": [
+            "Breeza"
+          ],
+          "snippet": "For most people in this situation, two or three models cover nearly every need. Keep the receipt and the box for the first month: noise and airflow are hard to judge until the unit has run in your own room.\n\nOwners like the Breeza's compact"
+        },
+        {
+          "answer_id": "demo-a-doubao-p11-r1",
+          "probe_run_id": "demo-doubao-p11-r1",
+          "prompt_id": "demo-p11",
+          "prompt_text": "Why is my air purifier making a rattling noise?",
+          "intent_class": "troubleshooting",
+          "competitors_mentioned": [
+            "AeroPure"
+          ],
+          "snippet": "A rattling or buzzing purifier is usually a filter-seating or airflow problem, not a dead motor. If you tell me your room size and budget, I can narrow this to a single recommendation.\n\nAeroPure is effective on high fan speeds, though sever"
+        },
+        {
+          "answer_id": "demo-a-doubao-p12-r2",
+          "probe_run_id": "demo-doubao-p12-r2",
+          "prompt_id": "demo-p12",
+          "prompt_text": "How often should I replace the filter in my air purifier?",
+          "intent_class": "troubleshooting",
+          "competitors_mentioned": [
+            "ClearWind"
+          ],
+          "snippet": "A rattling or buzzing purifier is usually a filter-seating or airflow problem, not a dead motor. Keep the receipt and the box for the first month: noise and airflow are hard to judge until the unit has run in your own room.\n\nThe ClearWind c"
+        },
+        {
+          "answer_id": "demo-a-doubao-p12-r3",
+          "probe_run_id": "demo-doubao-p12-r3",
+          "prompt_id": "demo-p12",
+          "prompt_text": "How often should I replace the filter in my air purifier?",
+          "intent_class": "troubleshooting",
+          "competitors_mentioned": [
+            "AeroPure",
+            "PureHaven"
+          ],
+          "snippet": "A rattling or buzzing purifier is usually a filter-seating or airflow problem, not a dead motor. When in doubt, power the unit off, remove and reseat the filter, and restart on the lowest fan speed.\n\nReplacement filters for the AeroPure are"
+        }
+      ],
+      "n_lost_answers": 19,
+      "topic_gaps": [
+        {
+          "intent_class": "comparison",
+          "n_answers": 6,
+          "brand_mention_rate": 0.5,
+          "leader": "PureHaven",
+          "leader_mention_rate": 0.8333333333333334,
+          "gap": 0.33333333333333337
+        },
+        {
+          "intent_class": "recommendation",
+          "n_answers": 9,
+          "brand_mention_rate": 0.3333333333333333,
+          "leader": "AeroPure",
+          "leader_mention_rate": 0.5555555555555556,
+          "gap": 0.22222222222222227
+        },
+        {
+          "intent_class": "informational",
+          "n_answers": 12,
+          "brand_mention_rate": 0.4166666666666667,
+          "leader": "PureHaven",
+          "leader_mention_rate": 0.5833333333333334,
+          "gap": 0.16666666666666669
+        }
+      ],
+      "source_gaps": [
+        {
+          "domain": "toutiao.com",
+          "source_class": "ecosystem",
+          "source_platform": "toutiao",
+          "citations_in_lost_answers": 37,
+          "citations_in_brand_answers": 33
+        },
+        {
+          "domain": "baike.baidu.com",
+          "source_class": "ecosystem",
+          "source_platform": "baike",
+          "citations_in_lost_answers": 20,
+          "citations_in_brand_answers": 21
+        },
+        {
+          "domain": "douyin.com",
+          "source_class": "ecosystem",
+          "source_platform": "douyin",
+          "citations_in_lost_answers": 19,
+          "citations_in_brand_answers": 23
+        },
+        {
+          "domain": "smzdm.com",
+          "source_class": "earned",
+          "source_platform": "web",
+          "citations_in_lost_answers": 12,
+          "citations_in_brand_answers": 11
+        },
+        {
+          "domain": "zhihu.com",
+          "source_class": "earned",
+          "source_platform": "web",
+          "citations_in_lost_answers": 11,
+          "citations_in_brand_answers": 7
+        },
+        {
+          "domain": "purehaven.example.com",
+          "source_class": "competitor",
+          "source_platform": "web",
+          "citations_in_lost_answers": 4,
+          "citations_in_brand_answers": 2
+        },
+        {
+          "domain": "breeza.example.com",
+          "source_class": "competitor",
+          "source_platform": "web",
+          "citations_in_lost_answers": 2,
+          "citations_in_brand_answers": 1
+        },
+        {
+          "domain": "clearwind.example.com",
+          "source_class": "competitor",
+          "source_platform": "web",
+          "citations_in_lost_answers": 2,
+          "citations_in_brand_answers": 1
+        },
+        {
+          "domain": "aeropure.example.com",
+          "source_class": "competitor",
+          "source_platform": "web",
+          "citations_in_lost_answers": 1,
+          "citations_in_brand_answers": 1
+        }
+      ]
+    }
+  }
+}

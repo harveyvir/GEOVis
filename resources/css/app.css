@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+[x-cloak] { display: none !important; }
+
+/* GEOVis authentication. */
+.auth-page { background: #fbfcf9; color: #213c35; }
+.auth-shell { display: grid; grid-template-columns: minmax(420px, 47%) 1fr; min-height: 100svh; }
+.auth-story { padding: 40px 56px 28px; display: flex; flex-direction: column; background: #edf1e7; position: relative; overflow: hidden; }
+.auth-story::before { content: ''; position: absolute; width: 620px; height: 620px; border: 1px solid #dce3d5; border-radius: 50%; right: -340px; top: 80px; box-shadow: 0 0 0 70px #e5eadf66, 0 0 0 140px #e5eadf44; pointer-events: none; }
+.auth-brand { display: inline-flex; align-items: center; gap: 11px; font-size: 25px; font-weight: 700; letter-spacing: -1px; align-self: flex-start; position: relative; }
+.auth-brand-dot { color: #699460; }
+.auth-story-content { position: relative; width: 100%; max-width: 470px; margin: auto; padding: 55px 0 36px; }
+.auth-eyebrow { display: flex; align-items: center; gap: 9px; font-size: 10px; font-weight: 600; letter-spacing: 1.8px; color: #5a705c; }
+.auth-eyebrow > span { width: 6px; height: 6px; border-radius: 50%; background: #749568; }
+.auth-story h2 { font-size: clamp(44px, 4.1vw, 62px); line-height: 1.09; letter-spacing: -2.8px; font-weight: 500; margin: 22px 0 20px; }
+.auth-story h2 > span { color: #7c9d67; }
+.auth-story-description { color: #657264; font-size: 14px; line-height: 1.8; max-width: 350px; }
+.auth-preview { margin-top: 35px; background: #ffffffed; border: 1px solid #fff; border-radius: 15px; padding: 22px 24px 0; box-shadow: 0 14px 40px -24px #445a4050; transform: rotate(-1.5deg); }
+.auth-preview-heading { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 12px; font-weight: 600; }
+.auth-preview-icon { display: inline-flex; justify-content: center; align-items: center; border-radius: 6px; background: #eef3e9; width: 24px; height: 24px; margin-right: 7px; color: #577957; }
+.auth-sample-tag { border: 1px solid #e3e8df; padding: 4px 7px; border-radius: 4px; font-size: 9px; color: #74816e; font-weight: 400; white-space: nowrap; }
+.auth-preview-score { display: flex; align-items: center; gap: 14px; margin-top: 19px; }
+.auth-preview-score > strong { font-size: 38px; line-height: 1.2; font-weight: 500; letter-spacing: -1.8px; }
+.auth-preview-score > strong > span { font-size: 24px; color: #7d8b78; }
+.auth-preview-change { border-radius: 4px; color: #4f7647; background: #edf4e7; font-size: 10px; padding: 4px 6px; }
+.auth-preview-caption { font-size: 10px; color: #84907e; margin-top: 4px; }
+.auth-chart { width: 100%; margin-top: 17px; overflow: visible; }
+.auth-chart-labels { display: flex; justify-content: space-between; color: #8b9586; font-size: 9px; margin: 4px 0 16px; }
+.auth-preview-metrics { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid #edf0e8; padding: 16px 0 19px; gap: 12px; }
+.auth-preview-metrics > div { display: flex; flex-direction: column; gap: 5px; }
+.auth-preview-metrics span { color: #84907e; font-size: 9px; }
+.auth-preview-metrics strong { font-size: 20px; font-weight: 500; letter-spacing: -.6px; }
+.auth-preview-metrics small { color: #7d8b78; font-size: 13px; }
+.auth-provider-list { display: flex; justify-content: center; align-items: center; gap: 14px; flex-wrap: wrap; font-size: 10px; color: #71806b; margin-top: 28px; }
+.auth-provider-list i { width: 3px; height: 3px; border-radius: 50%; background: #a0ae95; }
+.auth-story-footer { position: relative; color: #8b9782; font-size: 10px; letter-spacing: .3px; }
+.auth-main { padding: 42px 48px 28px; display: flex; flex-direction: column; min-width: 0; }
+.auth-topline, .auth-footer { display: flex; justify-content: space-between; gap: 16px; color: #939b90; font-size: 10px; }
+.auth-topline > a { color: #5d7161; }
+.auth-topline > a > span { margin-left: 6px; }
+.auth-form-wrap { width: 100%; max-width: 368px; margin: auto; padding: 70px 0; }
+.auth-form-kicker { font-size: 9px; letter-spacing: 1.6px; color: #839076; font-weight: 600; }
+.auth-form-heading h1 { font-size: 35px; line-height: 1.25; font-weight: 500; letter-spacing: -1.3px; margin-top: 13px; }
+.auth-form-heading p { font-size: 14px; color: #687660; line-height: 1.8; margin-top: 11px; }
+.auth-login-form { margin-top: 34px; }
+.auth-label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 9px; color: #465646; }
+.auth-input { width: 100%; border: 1px solid #dce2d7; border-radius: 7px; background: #fff; min-height: 46px; padding: 12px 14px; font-size: 14px; color: #213c35; box-shadow: 0 1px 2px #243e3503; }
+.auth-input::placeholder { color: #a1aa9a; }
+.auth-input:focus { border-color: #638269; outline: none; --tw-ring-color: #63826930; box-shadow: 0 0 0 3px #63826920; }
+.auth-input-invalid { border-color: #dc6c62; }
+.auth-password-field { margin-top: 23px; }
+.auth-label-row { display: flex; justify-content: space-between; align-items: baseline; }
+.auth-label-row > a { font-size: 12px; color: #5c7050; }
+.auth-password-input { position: relative; }
+.auth-password-input .auth-input { padding-right: 48px; }
+.auth-password-toggle { position: absolute; right: 3px; top: 3px; height: 40px; width: 40px; display: flex; justify-content: center; align-items: center; color: #89957f; border-radius: 4px; }
+.auth-remember { display: flex; gap: 8px; align-items: center; font-size: 12px; color: #637458; margin: 20px 0 25px; width: fit-content; cursor: pointer; }
+.auth-remember input { width: 14px; height: 14px; border-color: #d0d9c8; border-radius: 3px; color: #264c3e; --tw-ring-color: #638269; }
+.auth-submit { display: flex; justify-content: center; align-items: center; gap: 15px; width: 100%; min-height: 47px; padding: 12px; background: #254d3f; color: #fff; font-size: 14px; font-weight: 500; border-radius: 7px; box-shadow: 0 3px 6px #254d3f12; transition: background .15s, box-shadow .15s; }
+.auth-submit:hover { background: #183c2e; box-shadow: 0 4px 12px #254d3f25; }
+.auth-submit > span { color: #c3d9ba; font-size: 17px; line-height: 1; }
+.auth-register-link { margin-top: 25px; text-align: center; color: #687660; font-size: 12px; }
+.auth-register-link a { color: #3b5c47; font-weight: 600; margin-left: 5px; }
+.auth-form-note { display: flex; justify-content: center; align-items: center; gap: 7px; padding-top: 27px; margin-top: 29px; border-top: 1px solid #e9ede4; color: #9ba590; font-size: 9px; }
+.auth-page a:hover { color: #234c3c; }
+.auth-page a.auth-submit:hover { color: #fff; }
+.auth-welcome-features { margin: 30px 0; display: grid; gap: 17px; color: #637458; font-size: 13px; }
+.auth-welcome-features span { display: inline-block; margin-right: 13px; color: #889e79; font-size: 11px; }
+.auth-page a:focus-visible, .auth-page button:focus-visible { outline: 2px solid #5e8065; outline-offset: 4px; }
+@media (min-width: 1600px) { .auth-story { padding-left: 80px; padding-right: 80px; } }
+@media (max-width: 1023px) {
+    .auth-shell { grid-template-columns: minmax(330px, 44%) 1fr; }
+    .auth-story { padding: 32px 30px 24px; }
+    .auth-main { padding: 34px 30px 24px; }
+    .auth-story h2 { font-size: 45px; }
+    .auth-preview { padding: 18px 18px 0; }
+    .auth-topline > span { display: none; }
+    .auth-topline { justify-content: flex-end; }
+}
+@media (max-width: 767px) {
+    .auth-shell { display: flex; flex-direction: column; }
+    .auth-story { padding: 24px; background: #edf1e7; }
+    .auth-story::before, .auth-story-content, .auth-story-footer { display: none; }
+    .auth-brand { font-size: 23px; }
+    .auth-main { flex: 1; padding: 24px; }
+    .auth-topline { justify-content: flex-end; }
+    .auth-topline > span, .auth-topline a { display: none; }
+    .auth-form-wrap { padding: 38px 0 60px; }
+    .auth-form-heading h1 { font-size: 33px; }
+    .auth-footer { font-size: 9px; }
+}
+
+/*
+ * GEOVis dashboard (P5): small component classes for the repeated
+ * dashboard patterns. Most styling is Tailwind utilities inline in the
+ * Blade views; only the patterns used across several views live here.
+ */
+@layer components {
+    /* A filter pill (market filter, assistant switcher) — the active
+       state is swapped in by dashboard.js, which toggles the same
+       utility classes, so these are the shared base only. */
+    .market-filter-btn,
+    .assistant-option {
+        @apply transition-colors duration-150 cursor-pointer;
+    }
+
+    /* Long answer text: wrap anywhere so a single unbroken token (a
+       long URL, a pasted key) never overflows the card. */
+    .answer-text {
+        overflow-wrap: anywhere;
+    }
+}

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  GEOVis host agent — launchd service (macOS, auto-start on login).
+
+  Installed by launchers/geovis-start.sh with the install flag (see
+  collectors/AGENT.md). Do not edit the installed copy by hand — it
+  is generated from this template with the real checkout and Python
+  paths filled in. To remove it: launchers/geovis-start.sh with the
+  uninstall flag (or launchctl unload
+  ~/Library/LaunchAgents/com.geovis.agent.plist).
+
+  The placeholders below are filled in by the installer:
+    <GEOVIS_CHECKOUT> — absolute path of the GEOVis repo checkout
+    <CONDA> — absolute path of the conda binary (the agent then runs
+      as `conda run -n GEO python ...`). If you run the agent with a
+      plain Python instead, the installer replaces the whole
+      `<CONDA> run -n GEO python` run with that Python's path.
+
+  The agent reads collectors/agent.json next to the script; on first
+  run it generates the shared token there, and the app reads it from
+  that file automatically — no token copying needed.
+-->
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.geovis.agent</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>&lt;CONDA&gt;</string>
+        <string>run</string>
+        <string>-n</string>
+        <string>GEO</string>
+        <string>python</string>
+        <string>&lt;GEOVIS_CHECKOUT&gt;/collectors/geovis_agent.py</string>
+    </array>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>StandardOutPath</key>
+    <string>&lt;GEOVIS_CHECKOUT&gt;/storage/logs/geovis-agent.out.log</string>
+    <key>StandardErrorPath</key>
+    <string>&lt;GEOVIS_CHECKOUT&gt;/storage/logs/geovis-agent.err.log</string>
+</dict>
+</plist>

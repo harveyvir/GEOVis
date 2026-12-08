@@ -1,0 +1,26 @@
+{
+  "port": 18900,
+  "token": null,
+  "data_dir": null,
+  "python": null,
+  "accounts": [
+    {
+      "id": "account-0",
+      "profile_dir": null,
+      "cdp_port": 18800,
+      "windows_cdp_port": 18810
+    },
+    {
+      "id": "account-1",
+      "profile_dir": null,
+      "cdp_port": 18801,
+      "windows_cdp_port": 18811
+    },
+    {
+      "id": "account-2",
+      "profile_dir": null,
+      "cdp_port": 18802,
+      "windows_cdp_port": 18812
+    }
+  ]
+}
